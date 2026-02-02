@@ -1,9 +1,6 @@
 <h1 align="center">Hi 👋, I'm Shaliz</h1>
 <h3 align="center">A passionate frontend developer from Iran</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shalizsharafi&label=Profile%20views&color=0e75b6&style=flat" alt="shalizsharafi" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shalizsharafi" alt="shalizsharafi" /></a> </p>
 
 - 👨‍💻 All of my projects are available at [https://github.com/ShalizSharafi](https://github.com/ShalizSharafi)
 
