@@ -11,12 +11,12 @@
 
 ---
 
-## 👩‍💻 About me
+##  About me
 
-- 🎓 B.Sc. in **Computer Engineering**, currently pursuing an **M.Sc. in Computer Networks**
-- 🌱 Focused on becoming a **front-end developer**, with a growing interest in full-stack work
-- 📷 Off the keyboard, I'm a **photography** lover. I like to see the world through a lens
-- 💬 Ask me about React, Next.js, Tailwind, or networking
+-  B.Sc. in **Computer Engineering**, currently pursuing an **M.Sc. in Computer Networks**
+-  Focused on becoming a **front-end developer**, with a growing interest in full-stack work
+-  Off the keyboard, I'm a **photography** lover. I like to see the world through a lens
+-  Ask me about React, Next.js, Tailwind, or networking
 
 ## 🛠️ Tech stack
 
@@ -61,4 +61,4 @@ I'm open to junior front-end opportunities and collaborations. The best way to r
 
 ---
 
-<p align="center"><i>Always learning, always shipping. ✨</i></p>
+<p align="center"><i>Always learning, always shipping. </i></p>
