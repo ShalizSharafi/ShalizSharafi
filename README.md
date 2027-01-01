@@ -11,7 +11,9 @@
 
 About me :
 
-B.Sc. in Computer Engineering, currently pursuing an M.Sc. in Computer Networks
+currently pursuing an M.Sc. in Computer Networks
+ 
+B.Sc. in Computer Engineering,
 
 Focused on becoming a front-end developer, with a growing interest in full-stack development
 
